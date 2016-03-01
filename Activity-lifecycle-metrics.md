@@ -14,5 +14,5 @@ AndroidDevMetrics measures time of lifecycle methods (`onCreate()`, `onStart()`,
 
 Even without hidden framework features time measured by AndroidDevMetrics can be meaningful because it shows execution time which can be affected by you - the non-platform developer. What about the rest? Well, it's Googlers job to optimize internal code. 😉
 
-
+Here you can find more details about ActivityManager and measuring activity startup time:
 http://graphics-geek.blogspot.com/2015/10/measuring-activity-startup-time.html
